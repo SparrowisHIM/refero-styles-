@@ -1,0 +1,7 @@
+interface:
+  display_name: "Refero Styles"
+  short_description: "Apply public Refero design references."
+  default_prompt: "Use $refero-styles to apply this public Refero Styles reference to the UI."
+
+policy:
+  allow_implicit_invocation: true
